@@ -1,0 +1,520 @@
+@media (max-width: 1200px) {
+  .header {
+    padding: 20px 32px;
+  }
+
+  .header__menu {
+    gap: 35px;
+  }
+
+  .header__link {
+    font-size: 17px;
+  }
+
+  .header__buttons {
+    gap: 18px;
+  }
+
+  /*Natural Artifacts*/
+  .natural-artifacts {
+    padding: 86px 32px 144px 32px;
+    gap: 18px;
+  }
+
+  .natural-artifacts__title {
+    font-size: 42px;
+  }
+
+  .natural-artifacts__description {
+    font-size: 19px;
+    max-width: 550px;
+  }
+
+  .natural-artifacts__link {
+    font-size: 17px;
+  }
+
+  /*card-product*/
+  .products {
+    padding: 60px 32px 57px 32px;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .card-product__title {
+    font-size: 22px;
+  }
+
+  .card-product__description {
+    font-size: 15px;
+  }
+
+  .card-product__number {
+    max-width: 55px;
+    max-height: 55px;
+  }
+
+  /*new-artifacts*/
+  .new-artifacts {
+    padding: 60px 32px 119px 32px;
+  }
+
+  .new-artifacts__title {
+    font-size: 32px;
+    margin-bottom: 45px;
+  }
+
+  .artifact {
+    gap: 40px;
+  }
+
+  .artifact img {
+    width: 100%;
+  }
+  .artifact__description {
+    display: none;
+    gap: 22px;
+  }
+
+  .artifact__name {
+    font-size: 26px;
+  }
+
+  .support {
+    background: url(../images/bg/bg-down.png) center / cover no-repeat;
+    padding: 60px 32px 60px;
+    position: relative;
+  }
+
+  /*footer*/
+  .footer {
+    justify-content: center;
+  }
+
+  .footer__social {
+    gap: 33px;
+  }
+  .footer__link {
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+}
+
+@media (max-width: 1023.98px) {
+  .header {
+    padding: 20px 32px;
+  }
+  .header__menu {
+    gap: 35px;
+  }
+
+  .header__link {
+    font-size: 17px;
+  }
+
+  .header__logo img {
+    width: 65px;
+  }
+
+  .header__buttons {
+    gap: 18px;
+  }
+
+  /*Natural Artifacts*/
+  .natural-artifacts {
+    padding: 60px 30px;
+    gap: 16px;
+  }
+
+  .natural-artifacts__title {
+    font-size: 38px;
+  }
+
+  .natural-artifacts__description {
+    font-size: 18px;
+    max-width: 500px;
+  }
+
+  .natural-artifacts__link {
+    font-size: 16px;
+  }
+
+  /*card-product*/
+  .products {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 60px 32px 37px 33px;
+  }
+
+  .card-product {
+    flex: 1 1 calc(33.33333% - 20px);
+  }
+  .card-product:last-child {
+    display: none;
+  }
+
+  .card-product__wrapper {
+    height: 160px;
+  }
+
+  .card-product__container {
+    padding: 20px;
+  }
+
+  .card-product__title {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  .card-product__description {
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+
+  .card-product__number {
+    top: 15px;
+    left: 15px;
+  }
+
+  /*new-artifacts*/
+  .new-artifacts {
+    padding: 60px 30px;
+  }
+
+  .new-artifacts__title {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+
+  .artifact__description {
+    display: block;
+  }
+
+  .artifact {
+    gap: 35px;
+    flex-wrap: wrap;
+  }
+
+  .artifact img {
+    width: 100%;
+  }
+
+  .artifact__name {
+    font-size: 24px;
+  }
+
+  .artifact__text p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /*Support*/
+
+  .support {
+    background: url(../images/bg/bg-down.png) center / cover no-repeat;
+    padding: 60px 30px;
+    position: relative;
+  }
+  /*footer*/
+  .footer {
+    justify-content: center;
+  }
+
+  .footer__social {
+    gap: 33px;
+  }
+  .footer__link {
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 32px;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .header__menu {
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .header__link {
+    display: none;
+  }
+
+  .header__logo img {
+    max-width: 100px;
+  }
+
+  .header__buttons {
+    gap: 12px;
+  }
+
+  /*Natural Artifacts*/
+
+  .natural-artifacts__title {
+    font-weight: 700;
+    font-family: "Cormorant";
+    font-size: 60px;
+    margin-bottom: 5px;
+  }
+  .natural-artifacts__description {
+    display: none;
+    font-family: "Open Sans";
+    color: var(--color-primary);
+    margin-bottom: 5px;
+    font-weight: 200px;
+  }
+
+  /*card-product*/
+  .products {
+    gap: 20px;
+    justify-content: center;
+    padding: 60px 32px 37px 33px;
+  }
+  .card-product:last-child {
+    display: block;
+  }
+  .card-product {
+    flex: 1 1 calc(50% - 20px);
+    flex-wrap: wrap;
+  }
+
+  .card-product__wrapper {
+    height: 160px;
+  }
+
+  .card-product__container {
+    padding: 20px;
+  }
+
+  .card-product__number {
+    top: 15px;
+    left: 15px;
+  }
+
+  /*new-artifacts*/
+  .new-artifacts {
+    padding: 40px 20px;
+  }
+
+  .new-artifacts__title {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+
+  .artifact {
+    max-width: 100%;
+  }
+
+  .artifact__description {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .artifact__name {
+    font-size: 20px;
+  }
+
+  .artifact__text p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .artifact__link {
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .artifact__link .arrow svg {
+    max-width: 40px;
+    max-height: 14px;
+  }
+
+  /*Support*/
+  .support {
+    background: url(../images/bg/bg-down.png) center / cover no-repeat;
+    padding: 30px 60px;
+    position: relative;
+  }
+  .support__title {
+    font-family: "Cormorant";
+    font-style: italic;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+    color: var(--color-primary);
+    margin-bottom: 16px;
+  }
+  .support__description {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 20px 32px;
+  }
+
+  .header__menu {
+    gap: 15px;
+  }
+
+  .header__link {
+    display: none;
+    font-size: 12px;
+  }
+
+  .header__logo img {
+    width: 80px;
+  }
+
+  .header__buttons {
+    gap: 32px;
+  }
+
+  /*Natural artifact*/
+
+  .natural-artifacts__title {
+    font-weight: 700;
+    font-family: "Cormorant";
+    font-size: 60px;
+    margin-bottom: 5px;
+  }
+  .natural-artifacts__description {
+    font-family: "Open Sans";
+    color: var(--color-primary);
+    max-width: 675px;
+    margin-bottom: 5px;
+    font-weight: 200px;
+  }
+
+  /*card-product*/
+  .products {
+    padding: 25px 12px;
+    gap: 15px;
+    padding: 60px 32px 37px 33px;
+  }
+
+  .card-product {
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+  }
+
+  .card-product__wrapper {
+    max-height: 120px;
+    height: 120px;
+  }
+
+  .card-product__container {
+    padding: 12px;
+  }
+
+  .card-product__title {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .card-product__description {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+
+  .card-product__details {
+    padding: 8px 14px;
+    font-size: 12px;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .card-product__number {
+    max-width: 35px;
+    max-height: 35px;
+    top: 8px;
+    left: 8px;
+  }
+
+  /*new-artifacts*/
+  .new-artifacts {
+    padding: 25px 12px;
+  }
+
+  .new-artifacts__title {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .artifact img {
+    width: 100%;
+  }
+
+  .artifact__description {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .artifact__name {
+    font-size: 17px;
+  }
+
+  .artifact__text p {
+    font-size: 12px;
+  }
+
+  .artifact__link {
+    font-size: 12px;
+    gap: 6px;
+    align-self: center;
+  }
+
+  .artifact__link .arrow svg {
+    max-width: 32px;
+    max-height: 10px;
+  }
+  /*Support*/
+  .support {
+    background: url(../images/bg/bg-down.png) center / cover no-repeat;
+    padding: 30px 60px;
+    position: relative;
+  }
+  .support__title {
+    display: flex;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+  }
+  .support__description {
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    width: 825px;
+    height: 72px;
+    color: var(--color-primary);
+    margin-bottom: 24px;
+  }
+  .support__form {
+    width: 255px;
+    height: 183px;
+    gap: 24px;
+    position: relative;
+    z-index: 2;
+  }
+  /*footer*/
+  .footer {
+    justify-content: center;
+  }
+
+  .footer__social {
+    gap: 32px;
+  }
+  .footer__link {
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+}

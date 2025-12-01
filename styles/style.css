@@ -1,0 +1,11 @@
+.main{
+    padding-top: 60px;
+}
+
+:root{
+    --color-primary: #FFFFFF;
+    --color-green: #BAE249;
+    --color-grey: #899D9D;
+    --color-bg: #1D2F30;
+    --color-shade: #0B1919;
+}

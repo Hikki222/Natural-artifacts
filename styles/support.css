@@ -1,0 +1,40 @@
+.support {
+    background: url(../images/bg/bg-down.png) center / 100% no-repeat;
+    padding: 60px calc(50% - 1110px / 2) 60px;
+    position: relative;
+}
+
+.support::before {
+    content: '';
+    background-color: rgba(29, 47, 48, 0.7);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1; 
+}
+
+.support__title,
+.support__description{
+    position: relative;
+    z-index: 2;
+}
+
+.support__title{
+    font-family: 'Cormorant';
+    font-style: italic;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+    color: var(--color-primary);
+    margin-bottom: 16px;
+}
+.support__description{
+    font-family:'Open Sans';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--color-primary);
+    margin-bottom: 24px;
+}

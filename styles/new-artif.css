@@ -1,0 +1,85 @@
+.new-artifacts{
+    padding: 57px calc(50% - 1110px / 2) 60px;
+    
+}
+
+.new-artifacts__title{
+    margin-bottom: 30px;
+    font-family: 'Cormorant';
+    font-size: 48px;
+    font-weight: 700;
+    font-style: italic;
+    color: var(--color-primary);
+}
+
+.artifact{
+    display: flex;
+    gap: 30px;
+}
+
+.artifact__description{
+    background-color: var(--color-green);
+    gap: 8px;
+    padding: 16px 16px 24px;
+}
+.artifact__name{
+    font-family: 'Cormorant';
+    font-size: 24px;
+    color: var(--color-bg);
+    margin-bottom: 8px;
+}
+.artifact__text{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    font-family: 'Open Sans';
+    font-size: 16px;
+    line-height: 150%;
+    color: #506829;
+    margin-bottom: 75px;
+}
+.artifact__link{
+    color: #000000;
+    font-family: "Open Sans";
+    font-weight: 700;
+    font-size: 16px;
+}
+/*Изменение цвета при наведении*/
+.artifact__link:hover{
+    color: #688B05;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.artifact:hover{
+    color: #688B05;
+}
+
+.artifact:hover .arrow{
+    transform: translate(5px, 0);
+}
+  
+.artifact:hover .arrow svg{
+    transition: fill 0.3s ease;
+}
+
+.artifact:hover .arrow svg path{
+    fill:#688B05;
+}
+/*Изменение цвета при наведении*/
+/* .art__link:focus{
+    #
+} */
+
+.artifact:active .arrow{
+    color: #899D9D;
+    transition: all 0.3s ease;
+}
+
+.artifact:active svg{
+    transition: fill 0.3s ease;
+}
+
+.artifact:active svg path{
+    fill: #899D9D;
+}

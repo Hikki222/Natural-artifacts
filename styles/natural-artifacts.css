@@ -1,0 +1,75 @@
+.natural-artifacts{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: url(../images/bg/1_1.png) center / cover no-repeat;
+    position: relative;
+    padding: 146px calc(50% - 1110px / 2) 139px;
+}
+.natural-artifacts::before{
+    content: '';
+    background-color: rgba(29, 47, 48, 0.7);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+.natural-artifacts__title,
+.natural-artifacts__description,
+.natural-artifacts__link{
+    z-index: 2;
+    position: relative;
+}
+
+
+.natural-artifacts__title{
+    font-weight: 700;
+    font-family: 'Cormorant';
+    font-size: 60px;
+    margin-bottom: 24px;
+    max-width: 629px;
+    color: var(--color-primary);
+}
+.natural-artifacts__description{
+    font-family: 'Open Sans';
+    color: var(--color-primary);
+    max-width: 675px;
+    margin-bottom: 5px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%
+}
+.natural-artifacts__link {
+    display: flex;
+    align-items: center;
+    font-family: 'Open Sans';
+    font-size: 16px;
+    color: var(--color-green);
+    transition: color 0.3s ease;
+}
+
+.natural-artifacts__link:hover {
+    color: #91AC46;
+    cursor: pointer;
+}
+
+.arrow{
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.natural-artifacts__link:hover .arrow {
+    transform: translate(5px, 0);
+}
+
+.natural-artifacts__link svg{
+    transition: fill 0.3s ease;
+}
+
+.natural-artifacts__link:hover svg path{
+    fill: #688B05;
+}

@@ -1,0 +1,47 @@
+.header{
+    display: flex;
+    position: fixed;
+    top: 0;
+    background-color: var(--color-bg);
+    width: 100%;
+    z-index: 5;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px calc(50% - 1110px / 2);
+}
+.header ul{
+    list-style: none;
+    display: flex;
+    gap: 64px;
+}
+.header__menu a{
+    color: var(--color-primary);
+}
+.header__link{
+    font-family: 'Open Sans';
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    transition: color 0.3s ease;
+}
+
+.header__link:hover{
+    color: var(--color-green);
+    cursor: pointer;
+}
+
+.header__button{
+    background: transparent;
+    border: none;
+    transition: fill 0.3s ease;
+}
+
+.header__button:hover{
+    cursor: pointer;
+    color: #688B05;
+    fill: #688B05;
+}
+.header__buttons{
+    display: flex;
+    gap: 64px;
+}

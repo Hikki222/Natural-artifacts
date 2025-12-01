@@ -1,0 +1,83 @@
+.products{
+    display: flex;
+    gap: 30px;
+    padding: 60px calc(50% - 555px) 57px;
+}
+
+.card-product{
+    position: relative;
+    border: 1px solid var(--color-shade);
+    flex: 1 1 calc(25% - 20px);
+}
+
+.card-product__wrapper{
+    min-height: 180px;
+    padding: 30px 16px 30px 16px;
+}
+
+.card-product__title{
+    color: var(--color-primary);
+    font-family: 'Cormorant';
+    font-weight: 700px;
+    font-size: 24px;
+    line-height: 150%;
+}
+
+.card-product__details{
+    border: 1px solid var(--color-green);
+    padding: 10.5px 28.5px;
+    background-color: transparent;
+    color: var(--color-green);
+    font-size: 16px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.card-product__details:hover{
+    cursor: pointer;
+    background-color: var(--color-green);
+    color: var(--color-shade);
+}
+
+.card-product__details:active{
+    cursor: pointer;
+    background-color: #688B05;
+    color: var(--color-shade);
+}
+
+.card-product__wrapper_plant{
+        background: var(--color-shade) url(../images/img/plant.png) center no-repeat ;
+}
+
+.card-product__wrapper_flower{
+        background: var(--color-shade) url(../images/img/flower.png) center no-repeat ;
+}
+
+.card-product__wrapper_wood{
+        background: var(--color-shade) url(../images/img/wood.png) center no-repeat ;
+}
+
+.card-product__wrapper_leaf{
+        background: var(--color-shade) url(../images/img/leaf.png) center no-repeat ;
+}
+
+.card-product__container{
+    display: flex;
+    font-family: 'Open Sans';
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 16px 16px 24px 16px;
+    min-height: 313px;
+    gap: 20px;
+}
+.card-product__description{
+    color: var(--color-grey);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%
+}
+.card-product__number{
+    position: absolute;
+    left: 16px;
+    top: 16px;
+}

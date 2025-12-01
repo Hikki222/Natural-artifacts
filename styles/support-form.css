@@ -1,0 +1,53 @@
+.support__title{
+        font-family: "Cormorant";
+    font-style: italic;
+}
+.support__description{
+    font-family: "Open Sans";
+}
+
+.support__form{
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    gap: 24px;
+    position: relative;
+    z-index: 2;
+}
+.support__form input{
+    padding: 10.5px 16px;
+    max-width: 350px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.support__input:hover{
+    background-color: var(--color-grey);
+}
+
+.support__input:hover::placeholder{
+    color: var(--color-primary);
+}
+
+
+.support__input:focus{
+    outline: 1px solid #83A440;
+}
+
+.support__submit{
+    max-width: 145px;
+    max-height: 45px;
+    padding: 11.5px 26px;
+    background-color: var(--color-green);
+    cursor: pointer;
+    border: none;
+}
+.support__submit:hover{
+    background-color: #91AC46;
+}
+.support__submit::before{
+    border-style: inherit;
+}
+
